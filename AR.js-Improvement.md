@@ -56,7 +56,8 @@ From the above, we define the following technical requirements:
 * A maximum of 1 error message for permanent errors and temporary errors is displayed.
 
 ![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/uml.png)
-_Figure 4 - State diagram of how errors are displayed_
+
+_Figure 4 - State diagram of how errors are displayed._
 
 ### Fix Source code
 ![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/4.png)
