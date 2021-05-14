@@ -27,7 +27,7 @@ These correspond to the files that make use of the javacript alert() function.
 
 AR.js has two implementations for errors: 1) appending a HTML div to the document body with the error information; 2) using the alert() function.
 
-[IMAGE]
+![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/1.png)
 
 The implementation 1 is more appropriate since it does not rely on the alert() function and allows for element style customization via the Id attribute. The fix we propose will use a logic similar to this implementation.  
 
