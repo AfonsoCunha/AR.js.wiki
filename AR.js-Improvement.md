@@ -27,10 +27,10 @@ These correspond to the files that make use of the javacript alert() function.
 
 AR.js has two implementations for errors: 1) appending a HTML div to the document body with the error information; 2) using the alert() function.
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/1.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/1.png)
 _Figure 1 - Example of error triggered by appending a HTML div to the document body with the error information_
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/2.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/2.png)
 _Figure 2 - Example of error triggered using alert()_
 
 The implementation 1 is more appropriate since it does not rely on the alert() function and allows for element style customization via the Id attribute. The fix we propose will use a logic similar to this implementation.  
@@ -40,7 +40,7 @@ The implementation 1 is more appropriate since it does not rely on the alert() f
 AR.js provides two types of errors: permanent and temporary. Permanent errors correspond to situations where AR.js cannot function and in most situations will require some action by the user (e.g. to allow camera access permissions).
 Temporary errors correspond to situations where the performance of a AR.js may be compromised (e.g. when GPS reception is poor the application continues to function but will have lower precision). Temporary errors may self-resolve. For example, if GPS reception improves, AR.js element positioning accuracy will return to baseline. Because of the temporary nature of these errors, they should be dynamically displayed and removed. An example of such situation is described in Figure 3:
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/3.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/3.png)
 _Figure 3 – Code that dynamically adds and removes temporary errors based on whether the error condition is present or not._
 
 ### Number of permanent errors displayed
@@ -60,15 +60,15 @@ From the above, we define the following technical requirements:
 _Figure 4 - State diagram of how errors are displayed._
 
 ### Fix Source code
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/4.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/4.png)
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/5.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/5.png)
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/6.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/6.png)
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/7.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/7.png)
 
-![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/8.png)
+![](https://github.com/AfonsoCunha/AR.js/blob/master/Images/8.png)
 
 _Figure 5 - Example of application showing permanent error message with custom styling, after this improvement._
 
