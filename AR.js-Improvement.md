@@ -50,4 +50,7 @@ From the above, we define the following technical requirements:
 * A maximum of 1 error message for permanent errors and temporary errors is displayed.
 
 ### Fix Source code
+[Images]
 
+### Submit the fix
+Pull request was submitted on the project Github page. It can be found at https://github.com/AR-js-org/AR.js/pull/270
