@@ -64,5 +64,8 @@ From the above, we define the following technical requirements:
 
 ![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/7.png)
 
+![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/8.png)
+_Figure 5 - Example of application showing permanent error message with custom styling, after this improvement._
+
 ### Submit the fix
 Pull request was submitted on the project Github page. It can be found at https://github.com/AR-js-org/AR.js/pull/270
