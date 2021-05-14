@@ -41,6 +41,7 @@ AR.js provides two types of errors: permanent and temporary. Permanent errors co
 Temporary errors correspond to situations where the performance of a AR.js may be compromised (e.g. when GPS reception is poor the application continues to function but will have lower precision). Temporary errors may self-resolve. For example, if GPS reception improves, AR.js element positioning accuracy will return to baseline. Because of the temporary nature of these errors, they should be dynamically displayed and removed. An example of such situation is described in Figure 3:
 
 ![](https://github.com/AfonsoCunha/AR.js/blob/fix-alerts/Images/3.png)
+_Figure 3 – Code that dynamically adds and removes temporary errors based on whether the error condition is present or not._
 
 ### Number of permanent errors displayed
 
